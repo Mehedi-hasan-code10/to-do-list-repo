@@ -129,7 +129,11 @@
 
         addBtn.addEventListener('click', function () {
             const inputValue = input.value.trim();
-            if (!inputValue) return;
+            if (!inputValue){
+                alert('Enter Your list')
+                return;
+            } 
+                
 
             const container = document.createElement('div');
             container.className = 'task-container';
